@@ -22,4 +22,3 @@ public abstract class LivroMapper {
 
     public abstract ResultadoPesquisaLivroDTO toDTO(Livro livro);
 }
-
